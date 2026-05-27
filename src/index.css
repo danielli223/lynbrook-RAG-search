@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 211 94% 92%;
+    --foreground: 211 94% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 211 94% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 211 94% 15%;
+
+    --primary: 211 94% 20%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 211 70% 85%;
+    --secondary-foreground: 211 94% 15%;
+
+    --muted: 211 50% 88%;
+    --muted-foreground: 211 40% 35%;
+
+    --accent: 211 80% 80%;
+    --accent-foreground: 211 94% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 211 50% 80%;
+    --input: 211 30% 92%;
+    --ring: 211 94% 20%;
+
+    --radius: 0.75rem;
+
+    --chat-user: 211 94% 20%;
+    --chat-user-foreground: 0 0% 100%;
+    --chat-ai: 211 50% 88%;
+    --chat-ai-foreground: 211 94% 15%;
+    
+    --input-bar-bg: 211 94% 20%;
+  }
+
+  .dark {
+    --background: 211 94% 8%;
+    --foreground: 211 40% 98%;
+
+    --card: 211 50% 12%;
+    --card-foreground: 211 40% 98%;
+
+    --popover: 211 50% 12%;
+    --popover-foreground: 211 40% 98%;
+
+    --primary: 211 94% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 211 40% 18%;
+    --secondary-foreground: 211 40% 98%;
+
+    --muted: 211 40% 20%;
+    --muted-foreground: 211 30% 60%;
+
+    --accent: 211 50% 25%;
+    --accent-foreground: 211 80% 90%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 211 40% 98%;
+
+    --border: 211 40% 22%;
+    --input: 211 40% 22%;
+    --ring: 211 94% 50%;
+
+    --chat-user: 211 94% 50%;
+    --chat-user-foreground: 0 0% 100%;
+    --chat-ai: 211 40% 18%;
+    --chat-ai-foreground: 211 40% 95%;
+    
+    --input-bar-bg: 211 94% 20%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .chat-input-shadow {
+    box-shadow: 0 4px 24px -4px hsl(210 100% 50% / 0.15);
+  }
+}

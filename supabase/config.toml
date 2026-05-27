@@ -1,0 +1,13 @@
+project_id = "bmrfxuqqizxzkuiizwmi"
+
+[functions.ask]
+verify_jwt = false
+
+[functions.ingest]
+verify_jwt = false
+
+[functions.sync-to-openai]
+verify_jwt = false
+
+[functions.auto-sync-page]
+verify_jwt = false
